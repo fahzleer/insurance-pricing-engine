@@ -1,0 +1,23 @@
+name = "pool"
+version = "1.0.0"
+target = "erlang"
+
+description = "Elastic, supervised OTP worker pool for insurance premium pricing with crash-safe recovery"
+licence = "MIT"
+
+# Verified to compile + run successfully with this exact set:
+#   Gleam compiler 1.4.1  +  Erlang/OTP 25
+# Note: gleam_otp 0.13.0 uses the old actor API (start_spec/Spec/Ready)
+#   If upgraded to gleam_otp 1.0+, the API changes to actor.new/on_message — worker_pool.gleam would need updating
+[dependencies]
+gleam_stdlib = "0.40.0"
+gleam_erlang = "0.27.0"
+gleam_otp = "0.13.0"
+
+[dev-dependencies]
+gleeunit = "1.0.0"
+
+[repository]
+type = "github"
+user = "fahzleer"
+repo = "insurance-pricing-engine"
